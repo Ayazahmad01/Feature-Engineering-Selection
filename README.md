@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Feature Engineering &amp; Selection project cover" width="100%">
+</div>
+
 # Feature Engineering & Selection
 
 **Data science lab 10 | Building and selecting candidate features**
